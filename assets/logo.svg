@@ -1,0 +1,12 @@
+<svg width="97" height="91" viewBox="9 4 97 91" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Common Cents">
+  <!-- viewBox is cropped tight to the coin bounds (x:9–106, y:4–95) so the
+       top/bottom of the rendered image line up with the top/bottom coins. -->
+  <!-- back dark-teal coin -->
+  <circle cx="40" cy="64" r="31" fill="#15414A"/>
+  <!-- upper teal coin with inner ring -->
+  <circle cx="45" cy="35" r="31" fill="#236B78"/>
+  <circle cx="45" cy="35" r="22" fill="none" stroke="#3E8C99" stroke-width="3.5"/>
+  <!-- front orange coin with inner ring -->
+  <circle cx="77" cy="62" r="29" fill="#EF7A3D"/>
+  <circle cx="77" cy="62" r="20" fill="none" stroke="#D9551E" stroke-width="3.5"/>
+</svg>
